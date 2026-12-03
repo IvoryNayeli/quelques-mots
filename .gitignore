@@ -1,0 +1,4 @@
+# Liste blanche : seul le fichier chiffré est publié.
+*
+!.gitignore
+!index.html
